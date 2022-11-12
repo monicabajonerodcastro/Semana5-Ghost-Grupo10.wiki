@@ -1,0 +1,116 @@
+## Actualizar sitio web
+
+### Descripción
+
+Permite actualizar la información del sitio web donde se visualizan los posts y las páginas
+
+### Responsable
+
+* Camilo Tafur
+* Ivan Rodriguez
+  
+### Escenarios de prueba
+
+1. Actualizar el título del sitio web
+
+### Herramientas
+
+#### Kraken
+
+##### properties.json
+
+```json
+{
+  "LOGIN_URL": "http://localhost:2368/ghost/#/signin",
+  "USERNAME": "dc.tafur10@uniandes.edu.co",
+  "PASSWORD": "MISW202216"
+}
+```
+
+##### create_page.feature
+
+```feature
+Feature: Update website
+
+  @user1 @web
+  Scenario: As an administrator user I want to update my website title
+    Given I navigate to page "<LOGIN_URL>"
+    And I wait for 3 seconds
+    When I enter email "<USERNAME>"
+    And I wait for 1 seconds
+    When I enter password "<PASSWORD>"
+    And I wait for 1 seconds
+    When I click the login button
+    And I wait for 3 seconds
+    When I click the settings button
+    And I wait for 1 seconds
+    When I click the general button
+    And I wait for 1 seconds
+    When I click the title and description expand button
+    And I wait for 1 seconds
+    When I enter the new website title "My updated website title"
+    When I click the save button
+    And I wait for 1 seconds
+    Then I see the success update title message
+```
+
+##### create-page-steps.js
+
+```js
+const { When, Then } = require('@cucumber/cucumber');
+const { expect } = require('chai');
+
+When('I click the settings button', async function () {
+  const element = await this.driver.$('a[href="#/settings/"]');
+  return await element.click();
+});
+
+When('I click the general button', async function () {
+  const element = await this.driver.$('a[href="#/settings/general/"]');
+  return await element.click();
+});
+
+When('I click the title and description expand button', async function () {
+  const element = await this.driver.$('span*=Expand');
+  const parent = await element.$('..');
+  return await parent.click();
+});
+
+When('I enter the new website title {kraken-string}', async function (location) {
+  const element = await this.driver.$('.ember-text-field.gh-input.ember-view');
+  return await element.setValue(location);
+});
+
+Then('I see the success update title message', async function () {
+  const element = await this.driver.$$('span*=Saved');
+  expect(element).to.exist;
+});
+```
+
+#### Playwright
+```js
+console.log('--------------------------------------------------------------------------------------------------------------');
+console.log('Update website - Scenario 1 - As an administrator user I want to update my website title');
+console.log('--------------------------------------------------------------------------------------------------------------');
+await page.type('input[id=identification]', adminUser);
+await new Promise((r) => setTimeout(r, 1000));
+await page.type('input[id=password]', password);
+await new Promise((r) => setTimeout(r, 1000));
+await page.screenshot({ path: './Update website - Scenario 1/1 - Sign in.png' });
+await page.click('.login.gh-btn.gh-btn-login');
+await new Promise((r) => setTimeout(r, 3000));
+await page.locator('a[href="#/settings/"]').click();
+await new Promise((r) => setTimeout(r, 1000));
+await page.screenshot({ path: './Update website - Scenario 1/2 - Click general settings.png' });
+await page.locator('a[href="#/settings/general/"]').click();
+await new Promise((r) => setTimeout(r, 1000));
+await page.locator('text=Expand').first().click();
+await new Promise((r) => setTimeout(r, 1000));
+await page.locator('.ember-text-field.gh-input.ember-view').first().fill('My updated website title');
+await new Promise((r) => setTimeout(r, 1000));
+await page.screenshot({ path: './Update website - Scenario 1/3 - Fill the title form.png' });
+await page.locator('text=Save').click();
+await new Promise((r) => setTimeout(r, 500));
+await page.screenshot({ path: './Update website - Scenario 1/4 - Update the website successfully.png' });
+console.log('Update website - Scenario 1 - Completed');
+```
