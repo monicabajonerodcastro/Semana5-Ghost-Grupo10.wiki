@@ -38,8 +38,6 @@ Una vez que finalice la instalación, podrá ingresar en http://localhost:2368/g
 * Una versión soportada de Node.js, se recomienda la versión 14.21.x
 * Un gestor de paquetes como npm o yarn
 
-### Playwright
-
 #### Instalación de dependencias
 
 En una terminal diríjase a la carpeta Playwright del repositorio y ejecute el siguiente comando:
