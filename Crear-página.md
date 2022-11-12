@@ -98,7 +98,7 @@ Feature: Create page
     Then I see the success page creation message
 ```
 
-##### create-page-steps.feature
+##### create-page-steps.js
 
 ```js
 const { When, Then } = require('@cucumber/cucumber');
