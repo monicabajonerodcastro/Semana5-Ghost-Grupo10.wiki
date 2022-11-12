@@ -31,7 +31,7 @@ Permite actualizar la información del usuario autenticado, así como la contras
 }
 ```
 
-##### create_page.feature
+##### update_profile.feature
 
 ```feature
 Feature: Update profile
