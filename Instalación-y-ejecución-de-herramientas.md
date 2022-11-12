@@ -72,6 +72,8 @@ Una vez que haya instalado las dependencias del proyecto y haya configurado las 
 
 Este comando ejecutará las pruebas sobre Ghost
 
+### Playwrigth
+
 #### Prerequisistos
 
 * Descargar el repositorio
