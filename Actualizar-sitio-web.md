@@ -27,7 +27,7 @@ Permite actualizar la información del sitio web donde se visualizan los posts y
 }
 ```
 
-##### create_page.feature
+##### update_website.feature
 
 ```feature
 Feature: Update website
@@ -54,7 +54,7 @@ Feature: Update website
     Then I see the success update title message
 ```
 
-##### create-page-steps.js
+##### update-website-steps.js
 
 ```js
 const { When, Then } = require('@cucumber/cucumber');
