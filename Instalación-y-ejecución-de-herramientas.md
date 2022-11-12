@@ -40,7 +40,7 @@ Una vez que finalice la instalación, podrá ingresar en http://localhost:2368/g
 
 #### Instalación de dependencias
 
-En una terminal diríjase a la carpeta Playwright del repositorio y ejecute el siguiente comando:
+En una terminal diríjase a la carpeta Kraken del repositorio y ejecute el siguiente comando:
 
 ```bash
 npm install
