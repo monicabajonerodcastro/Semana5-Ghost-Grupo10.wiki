@@ -1,22 +1,61 @@
 ## Instalación y ejecución de herramientas
 
+### Ghost
+
+#### Prerequisistos
+
+* Un computador corriendo MacOS, Windows o Linux
+* Una versión soportada de Node.js, se recomienda la versión 14.21.x
+* Un gestor de paquetes como npm o yarn
+* Un directorio vacío en su computador
+
+#### Instalación de Ghost CLI
+
+El módulo npm se puede instalar con npm o yarn en una máquina local, según sus preferencias:
+
+```bash
+npm install ghost-cli@latest -g
+```
+
+#### Instalación de Ghost
+
+En su terminal, diríjase en un directorio vacío y ejecute el comando de instalación:
+
+```
+ghost install local
+```
+
+Una vez que finalice la instalación, podrá ingresar en http://localhost:2368/ghost para acceder a Ghost Admin
+
 ### Playwright
 
 #### Prerequisistos
 
 * Descargar el repositorio
-* Tener instalado Ghost
-* Ghost está en ejecución y se despliega en http://localhost:2368/
-* Tener un usuario administrador creado y activo
-* Versión actualizada de Node.js instalada en su computadora y dependencia Playwright
-* Versión actualizada del manejador de paquetes npm instalada en su computadora.
-* Tener instalado node y la dependencia Playwright
+* Haber instalado Ghost en su computador
+* Ghost Admin se ejecuta y despliega correctamente en http://localhost:2368/ghost
+* Tener un usuario administrador de Ghost creado y activo en su computador
+* Una versión soportada de Node.js, se recomienda la versión 14.21.x
+* Un gestor de paquetes como npm o yarn
 
-#### Pasos
+#### Instalción de dependencias
 
-1. Ubiquese dentro de la carpeta playwright del repositorio
-2. Asegure que la dependencia Playwright está instalada mediante el comando "npm install playwright"
-3. Asegurese que Gosht está en ejecución y se despliega en http://localhost:2368/
-4. Corra el comando "node index.js" en consola
-5. Ingrese el email y contraseña solicitados
-6. Una vez se lea el mensaje de que todas las pruebas finalizaron, podrá ingresar a la carpeta correspondiente dentro de playwright para ver los resultados en imagenes. Por ejemplo para la funcionalidad Crear Post en escenario 1 encontrará la carpeta "Crear Post - escenario1"
+En una terminal diríjase a la carpeta Playwright del repositorio y ejecute el siguiente comando:
+
+```bash
+npm install
+```
+
+Este comando instalará los paquetes de los que depende el proyecto
+
+#### Ejecución de pruebas
+
+En una terminal diríjase a la carpeta Playwright del repositorio y ejecute el siguiente comando:
+
+```bash
+node index.js
+```
+
+Este comando le solicitará las credenciales de su usuario administrador de Ghost y empezará a ejecutar las pruebas.
+
+Cuando lea el mensaje de que todas las pruebas finalizaron, podrá ingresar a la carpeta correspondiente dentro de Playwright para ver los resultados en imágenes. Por ejemplo, para la funcionalidad Crear Post - Escenario 1, encontrará la carpeta "Crear Post - escenario1"
