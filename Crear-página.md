@@ -24,9 +24,7 @@ Permite crear una página con contenido y publicarla
 {
   "LOGIN_URL": "http://localhost:2368/ghost/#/signin",
   "USERNAME": "dc.tafur10@uniandes.edu.co",
-  "PASSWORD": "MISW202216",
-  "NEW_PASSWORD": "MISW202215",
-  "WRONG_PASSWORD": "WRONGPASSWORD"
+  "PASSWORD": "MISW202216"
 }
 ```
 
