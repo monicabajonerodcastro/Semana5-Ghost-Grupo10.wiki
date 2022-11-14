@@ -71,7 +71,7 @@ Feature: Create member
     Then I see a error message
 ```
 
-##### update-website-steps.js
+##### create-member-steps.js
 
 ```js
 const { When, Then } = require('@cucumber/cucumber');
