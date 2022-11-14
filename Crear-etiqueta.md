@@ -6,7 +6,7 @@ Permite la creación de etiquetas
 
 ### Escenarios de prueba
 
-1. Crear una etiqueta con un nombre valido
+1. Crear una etiqueta solo con el nombre
 2. Crear una etiqueta especificando slug y descripción
 3. Crear una etiqueta con el nombre y una tarjeta de facebook
 4. Iniciar la creación de etiqueta y volver a la lista de tags sin guardar los cambios
