@@ -1,13 +1,6 @@
-## Actualizar sitio web
-
 ### Descripción
 
 Permite actualizar la información del sitio web donde se visualizan los posts y las páginas
-
-### Responsable
-
-* Camilo Tafur
-* Ivan Rodriguez
   
 ### Escenarios de prueba
 
