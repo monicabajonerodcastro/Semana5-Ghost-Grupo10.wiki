@@ -1,5 +1,3 @@
-## Crear Etiqueta
-
 ### Descripción
 
 Permite la creación de etiquetas
