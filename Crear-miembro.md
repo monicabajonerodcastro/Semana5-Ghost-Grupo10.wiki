@@ -17,7 +17,7 @@ Permite la creación de nuevos miembros al equipo.
 {
   "LOGIN_URL": "http://localhost:2368/ghost/#/signin",
   "USERNAME": "user@test.com",
-  "PASSWORD": "Pass12345"
+  "PASSWORD": "Pass12345*"
 }
 ```
 
