@@ -1,11 +1,6 @@
 ### Descripción
 
 Permite la creación de nuevos miembros al equipo.
-
-### Responsable
-
-* Camilo Tafur
-* Ivan Rodriguez
   
 ### Escenarios de prueba
 
