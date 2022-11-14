@@ -1,5 +1,3 @@
-## Crear página
-
 ### Descripción
 
 Permite crear una página con contenido y publicarla 
