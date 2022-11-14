@@ -5,7 +5,7 @@
   * Crear etiqueta                               
   * Crear post                                   
   * [Crear página](Crear-página)                 
-  * [Crear Miembro](Crear-miembro)                 
+  * [Crear miembro](Crear-miembro)                 
   * [Actualizar sitio web](Actualizar-sitio-web) 
   * [Actualizar perfil](Actualizar-perfil)
 * [Instalación y ejecución de herramientas](Instalación-y-ejecución-de-herramientas)
