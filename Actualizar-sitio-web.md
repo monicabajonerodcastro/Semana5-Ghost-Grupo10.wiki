@@ -12,6 +12,10 @@ Permite actualizar la información del sitio web donde se visualizan los posts y
 ### Escenarios de prueba
 
 1. Actualizar el título del sitio web
+2. Actualizar el lenguaje de publicacion del sitio web
+3. Actualizar la metadata del sitio web
+4. Actualizar la tarjeta informativa del twitter del sitio web
+5.  Actualizar las cuentas de redes sociales del sitio web
 
 ### Herramientas
 
