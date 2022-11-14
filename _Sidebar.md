@@ -8,5 +8,4 @@
   * [Crear miembro](Crear-miembro)
   * [Actualizar sitio web](Actualizar-sitio-web)
   * [Actualizar perfil](Actualizar-perfil)
-* [Instalación y ejecución de herramientas](Instalación-y-ejecución-de-herramientas)
 * [Análisis de herramientas](Análisis-de-herramientas)
