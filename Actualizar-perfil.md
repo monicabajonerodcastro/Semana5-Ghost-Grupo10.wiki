@@ -1,14 +1,7 @@
-## Actualizar perfil
-
 ### Descripción
 
 Permite actualizar la información del usuario autenticado, así como la contraseña de inicio de sesión
 
-### Responsable
-
-* Camilo Tafur
-* Ivan Rodriguez
-  
 ### Escenarios de prueba
 
 1. Actualizar la información del usuario
