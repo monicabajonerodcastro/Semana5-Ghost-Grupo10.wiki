@@ -1,5 +1,3 @@
-## Crear Miembro
-
 ### Descripción
 
 Permite la creación de nuevos miembros al equipo.
