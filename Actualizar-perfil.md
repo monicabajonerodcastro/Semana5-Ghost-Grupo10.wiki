@@ -17,7 +17,7 @@ Permite actualizar la información del usuario autenticado, así como la contras
 ```json
 {
   "LOGIN_URL": "http://localhost:2368/ghost/#/signin",
-  "USERNAME": "dc.tafur10@uniandes.edu.co",
+  "USERNAME": "user@test.com",
   "PASSWORD": "MISW202216",
   "NEW_PASSWORD": "MISW202215",
   "WRONG_PASSWORD": "WRONGPASSWORD"
