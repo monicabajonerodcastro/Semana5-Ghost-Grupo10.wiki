@@ -19,7 +19,7 @@ Permite la creación de etiquetas
 {
   "LOGIN_URL": "http://localhost:2368/ghost/#/signin",
   "USERNAME": "user@test.com",
-  "PASSWORD": "Pass12345"
+  "PASSWORD": "Pass12345*"
 }
 ```
 
