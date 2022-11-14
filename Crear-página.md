@@ -16,8 +16,8 @@ Permite crear una página con contenido y publicarla
 ```json
 {
   "LOGIN_URL": "http://localhost:2368/ghost/#/signin",
-  "USERNAME": "dc.tafur10@uniandes.edu.co",
-  "PASSWORD": "MISW202216"
+  "USERNAME": "user@test.com",
+  "PASSWORD": "Pass123"
 }
 ```
 
