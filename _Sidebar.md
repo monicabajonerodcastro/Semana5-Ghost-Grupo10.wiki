@@ -9,3 +9,6 @@
   * [Actualizar sitio web](Actualizar-sitio-web)
   * [Actualizar perfil](Actualizar-perfil)
 * [Análisis de herramientas](Análisis-de-herramientas)
+----------
+### Entrega Semana 6
+* [Resemble.js vs BackstopJS](Resemble-vs-backstop)
