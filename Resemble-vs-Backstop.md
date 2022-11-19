@@ -4,6 +4,10 @@
 
 #### Resemble.js
 
+* Esta librería presenta una diferenciación de imagen flexible. Se pueden ignorar los colores, el suavizado y los efectos de transparencia
+* Tiene la opción de cuadros delimitadores, por lo que se puede ejecutar la comparación de partes separadas de las imágenes
+* Se pueden ignorar algunas regiones de las imágenes durante la comparación
+
 #### BackstopJS
 
 * Genera reportes automáticamente
@@ -17,6 +21,7 @@
 
 #### Resemble.js
 
+* La función de comparación de imágenes se basa en la coincidencia de píxeles, es decir, comprobar diferencias entre pixeles RGB, lo cual no es óptimo para las pruebas de interfaz de usuario en la vida real.
 * No genera reportes automáticamene
 
 #### BackstopJS
