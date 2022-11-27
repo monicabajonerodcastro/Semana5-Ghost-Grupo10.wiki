@@ -14,4 +14,4 @@
 * [Resemble.js vs BackstopJS](Resemble-vs-backstop)
 
 ## Entrega Semana 7
-* [Estrategias para generar datos](https://github.com/monicabajonerodcastro/Semana5-Ghost-Grupo10/files/10097241/ESTRATEGIAS.PARA.GENERAR.DATOS.1.docx)
+* [Estrategias para generar datos](https://github.com/monicabajonerodcastro/Semana5-Ghost-Grupo10/files/10097382/ESTRATEGIAS.PARA.GENERAR.DATOS.1.docx)
